@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "TypeBot \u2013 Local Auto Typer",
+  "version": "1.0",
+  "description": "Reads text from a typing page and types it at an adjustable speed.",
+  "permissions": [
+    "debugger",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TypeBot",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "commands": {
+    "toggle-typing": {
+      "suggested_key": {
+        "default": "Alt+Shift+T"
+      },
+      "description": "Start / stop typing"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
